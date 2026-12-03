@@ -964,20 +964,14 @@ html { scroll-behavior: smooth; }
    being shrunk into the 360px poster column beside the text. */
 .card--clip { grid-template-columns: 1fr; }
 
-/* The projects list mixes full-width video cards with small text cards. As a
-   flex row the text cards sit centred between the video rows instead of
-   hugging the left edge of a three-column grid. */
+/* Every project card takes a full-width row, with or without media, so a
+   text-only card lines up with the video cards above and below it. */
 .cards--projects {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
 }
 .cards--projects > .card {
-  flex: 1 1 17rem;
-  max-width: 28rem;
-}
-.cards--projects > .card--media {
-  flex-basis: 100%;
+  flex: 1 1 100%;
   max-width: none;
 }
 
