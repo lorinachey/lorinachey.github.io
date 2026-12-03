@@ -426,8 +426,23 @@ th { font-family: var(--font-mono); font-size: var(--step--1); text-transform: u
   line-height: 1.4;
   color: #D6DCE3;
   max-width: 34ch;
-  margin: 0 0 var(--space-l);
+  margin: 0 0 var(--space-m);
   text-wrap: pretty;
+}
+
+// Sits in the hero, which is dark in both themes, so the colours are
+// hardcoded like the rest of the hero rather than taken from tokens.
+.hero-availability {
+  font-size: var(--step-0);
+  line-height: 1.5;
+  color: #AEB8C4;
+  max-width: 44ch;
+  margin: 0 0 var(--space-l);
+
+  a {
+    color: #6FC6D8;
+    white-space: nowrap;
+  }
 }
 
 .hero-actions {

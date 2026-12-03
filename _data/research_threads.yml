@@ -13,7 +13,7 @@
 # id stays `risk` so existing /research#risk links keep working.
 - id: risk
   tier: main
-  title: "Competence and risk awareness"
+  title: "Risk-aware decision making"
   accent: green
   status: "In preparation"
   # Self-hosted silent loop, cut from the master in assets/video/masters/.

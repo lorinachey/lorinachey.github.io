@@ -11,10 +11,10 @@ I am a PhD student and 2025 NDSEG Fellowship recipient at the University of Colo
 
 #### Currently open to
 
+* **Research scientist and postdoctoral positions** from 2028, when I expect to complete my PhD
 * **Research internships** for summer 2027 and summer 2028
 * **Visiting researcher positions** at other universities. I would like to spend time in other labs to trade ideas and start collaborations, and I bring my own funding, so hosting me need not carry a financial commitment.
-* **Research collaborations** on competence and risk awareness in robots and AI agents, and on generative occupancy prediction, embodied scene understanding, and multi-agent exploration
-* **Research scientist and postdoctoral positions** from 2028, when I expect to complete my PhD
+* **Research collaborations** on risk-aware decision making and competence assessment in robots and AI agents, and on generative occupancy prediction, embodied scene understanding, and multi-agent exploration
 
 Reach me on [LinkedIn](https://linkedin.com/in/lorinachey), or see the [contact page]({% link pages/contact.md %}).
 
