@@ -13,7 +13,7 @@
 # id stays `risk` so existing /research#risk links keep working.
 - id: risk
   tier: main
-  title: "Competence and risk awareness"
+  title: "Risk-aware decision making"
   accent: green
   status: "In preparation"
   # Self-hosted silent loop, cut from the master in assets/video/masters/.
@@ -36,17 +36,15 @@
     A quadruped sampling terrain around it in simulation while training with
     distributional reinforcement learning.
   summary: >-
-    Autonomous agents, whether robots or AI agents, should know what they are
-    competent to do and should take risk tolerance as an explicit input. Both
-    should still hold once the system
+    Autonomous agents should take risk tolerance as an explicit input and
+    know what they are competent to do, and both should hold once the system
     leaves the conditions it was calibrated in: when it is compressed,
     physically embodied, degraded, or handed to a new user. My thesis work
-    characterizes where competence and risk guarantees break between
-    calibration and deployment, and develops agents whose risk behaviour stays
-    calibrated under those conditions. One part of this uses distributional
-    reinforcement learning, which models the whole distribution of outcomes
-    rather than just the expected return, to learn locomotion and navigation
-    policies for quadruped agents that account for risk directly.
+    characterizes where those guarantees break and develops agents whose risk
+    behaviour stays calibrated. One part uses distributional reinforcement
+    learning, which models the whole distribution of outcomes rather than
+    just the expected return, to learn quadruped locomotion and navigation
+    policies that account for risk directly.
   # Upcoming work on compression and AI agents. Lorin is sending the details;
   # until then this renders a visible placeholder and blocks publishing.
   upcoming:

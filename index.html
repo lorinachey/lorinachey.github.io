@@ -17,9 +17,13 @@ title: Home
     <p class="hero-eyebrow">PhD Student &middot; CU Boulder</p>
     <h1 class="hero-name">Lorin Achey</h1>
     <p class="hero-lede">
-      I build autonomous agents that can assess their own competence and take
-      risk tolerance as an input, and I study where those guarantees break
-      between calibration and deployment.
+      I add risk dials to AI and ML systems, so robots and AI agents act
+      within a specified risk tolerance.
+    </p>
+    <p class="hero-availability">
+      Open to research internships (summer 2027, 2028) and research
+      scientist roles from 2028.
+      <a href="{% link pages/about.md %}">Details &rarr;</a>
     </p>
     <div class="hero-actions">
       <a class="btn btn--primary" href="{% link pages/research.md %}">See the research</a>
@@ -32,15 +36,12 @@ title: Home
 <section class="band">
   <p class="eyebrow">Thesis research</p>
   <article class="card card--thesis thread--green">
-    <h3>Competence and risk awareness</h3>
-    <p>Robots and AI agents should know what they are competent to do and take
-       risk tolerance as an explicit input, and both should still hold when the
-       system is compressed, physically embodied, degraded, or handed to a new
-       user. I study where those guarantees break between calibration and
-       deployment, and build agents whose risk behaviour stays calibrated.
-       One part of this uses distributional reinforcement learning to learn
-       quadruped locomotion and navigation policies that account for risk
-       directly.</p>
+    <h3>Risk-aware decision making</h3>
+    <p>Robots and AI agents should take risk tolerance as an input, a dial
+       someone sets and the agent follows, and should be able to assess their
+       own competence. I study where both break between calibration and
+       deployment, and train risk-aware quadruped locomotion and navigation
+       policies with distributional reinforcement learning.</p>
     <a class="card-more" href="{% link pages/research.md %}#risk">Read more &rarr;</a>
   </article>
 
@@ -49,22 +50,19 @@ title: Home
     <article class="card">
       <h3>Generative occupancy for exploration</h3>
       <p>Diffusion models that complete a 3D scene from partial observation, so a
-         robot can plan against what is probably there rather than only what it
-         has already seen.</p>
+         robot can plan against what is probably there.</p>
       <a class="card-more" href="{% link pages/research.md %}#occupancy">Read more &rarr;</a>
     </article>
     <article class="card">
       <h3>Embodied scene understanding</h3>
-      <p>Predicting where a carried object belongs in a home from the room layout,
-         the person carrying it, and what little is known of their routine, so a
-         robot can tidy or assist without being told where things go.</p>
+      <p>Predicting where a carried object belongs in a home, so a robot can
+         tidy or assist without being told where things go.</p>
       <a class="card-more" href="{% link pages/research.md %}#embodied">Read more &rarr;</a>
     </article>
     <article class="card">
       <h3>Multi-agent coordination</h3>
       <p>Planning where and when a team of robots should transmit when the radio
-         does not reach, so agents share what they have found without
-         backtracking to meet.</p>
+         does not reach, so agents share findings without backtracking to meet.</p>
       <a class="card-more" href="{% link pages/research.md %}#multiagent">Read more &rarr;</a>
     </article>
   </div>
