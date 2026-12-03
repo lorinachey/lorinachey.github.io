@@ -6,7 +6,5 @@ has_video: true
 has_clip: true
 ---
 
-My thesis is about autonomous agents, robots and AI agents alike, that know
-their own competence and take risk tolerance as an explicit input, and about
-keeping both of those true after deployment: when the system is compressed,
-physically embodied, degraded, or handed to a new user.
+My thesis is about giving robots and AI agents a risk dial: an explicit risk
+tolerance they act within, alongside an assessment of their own competence.
