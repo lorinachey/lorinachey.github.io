@@ -6,6 +6,5 @@ has_video: true
 has_clip: true
 ---
 
-My research centers on perception and sensor fusion for autonomous systems,
-risk-sensitive locomotion and navigation in unstructured environments, embodied
-AI for assistive robots, and collaborative multi-agent systems.
+My thesis is about giving robots and AI agents a risk dial: an explicit risk
+tolerance they act within, alongside an assessment of their own competence.

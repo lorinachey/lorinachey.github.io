@@ -426,8 +426,23 @@ th { font-family: var(--font-mono); font-size: var(--step--1); text-transform: u
   line-height: 1.4;
   color: #D6DCE3;
   max-width: 34ch;
-  margin: 0 0 var(--space-l);
+  margin: 0 0 var(--space-m);
   text-wrap: pretty;
+}
+
+// Sits in the hero, which is dark in both themes, so the colours are
+// hardcoded like the rest of the hero rather than taken from tokens.
+.hero-availability {
+  font-size: var(--step-0);
+  line-height: 1.5;
+  color: #AEB8C4;
+  max-width: 44ch;
+  margin: 0 0 var(--space-l);
+
+  a {
+    color: #6FC6D8;
+    white-space: nowrap;
+  }
 }
 
 .hero-actions {
@@ -504,6 +519,12 @@ th { font-family: var(--font-mono); font-size: var(--step--1); text-transform: u
 }
 .card h3 { margin-top: 0; }
 .card p { margin-bottom: 0; color: var(--ink-muted); }
+
+/* The thesis card on the home page spans the full row above the secondary
+   cards and carries a larger summary. */
+.card--thesis { margin-bottom: var(--space-2xl); }
+.card--thesis p { max-width: var(--measure); font-size: var(--step-0); }
+.cards-label { margin-bottom: var(--space-s); }
 
 /* Optional "Read more" link at the foot of a card, styled like .band-more. */
 .card-more {
@@ -777,6 +798,15 @@ a.media-title:hover { color: var(--accent); }
   border-bottom: 2px solid var(--accent);
 }
 
+/* Secondary research interests sit below the thesis thread. Same structure,
+   smaller titles, so the page reads as one main line of work plus others. */
+.tier-label {
+  max-width: var(--page-max);
+  margin: var(--space-2xl) auto var(--space-s);
+}
+.thread--secondary .thread-title { font-size: var(--step-1); }
+.thread--secondary + .thread--secondary { margin-top: var(--space-xl); }
+
 .thread-summary {
   max-width: var(--measure);
   color: var(--ink-muted);
@@ -934,20 +964,14 @@ html { scroll-behavior: smooth; }
    being shrunk into the 360px poster column beside the text. */
 .card--clip { grid-template-columns: 1fr; }
 
-/* The projects list mixes full-width video cards with small text cards. As a
-   flex row the text cards sit centred between the video rows instead of
-   hugging the left edge of a three-column grid. */
+/* Every project card takes a full-width row, with or without media, so a
+   text-only card lines up with the video cards above and below it. */
 .cards--projects {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
 }
 .cards--projects > .card {
-  flex: 1 1 17rem;
-  max-width: 28rem;
-}
-.cards--projects > .card--media {
-  flex-basis: 100%;
+  flex: 1 1 100%;
   max-width: none;
 }
 
